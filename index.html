@@ -1,393 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Marwa JOUILI — Ingénieure DevOps Junior, Consultante DevOps. CI/CD, automatisation, Docker, Jenkins, Ansible, Azure. Projets en IA, Data et Machine Learning.">
-<meta name="keywords" content="Marwa JOUILI, Ingénieure DevOps Junior, Consultante DevOps, DevOps, Cloud, CI/CD, Docker, Jenkins, Ansible, Azure, Kubernetes, Python, Bash, Intelligence Artificielle, Machine Learning, Data">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Marwa Jouili — Ingénieure DevOps & Cloud Junior. DevOps, CI/CD, Kubernetes, GitOps, automatisation et Cloud.">
 <meta name="author" content="Marwa JOUILI">
-<title>Marwa JOUILI — Ingénieure DevOps Junior | Cloud | Automatisation</title>
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#0b1728">
+<title>Marwa JOUILI — Ingénieure DevOps & Cloud Junior</title>
+<style>
+:root{--navy:#0b1728;--navy2:#142a40;--petrol:#087e83;--cyan:#54d3ce;--ink:#172436;--muted:#64748b;--paper:#f4f7fa;--line:#e1e8ef;--white:#fff;--radius:18px;--max:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.container{width:min(var(--max),calc(100% - 40px));margin:auto}
+.navbar{position:sticky;top:0;z-index:10;background:rgba(11,23,40,.97);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20}.nav-inner{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{color:white;font-weight:900;letter-spacing:.1em}.logo span,.footer-logo span{color:var(--cyan)}.nav-links{display:flex;gap:20px;flex-wrap:wrap}.nav-links a{font-size:.86rem;color:#d8e3ee}.nav-links a:hover{color:var(--cyan)}
+.hero{padding:100px 0 86px;color:white;background:radial-gradient(circle at 85% 20%,#087e8355,transparent 28%),linear-gradient(130deg,var(--navy),#123047 75%,#0b4148)}.hero-content{max-width:820px}.eyebrow,.kicker{color:var(--cyan);font-size:.75rem;font-weight:850;letter-spacing:.15em;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:25px;height:2px;background:var(--cyan);vertical-align:middle;margin-right:10px}h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.08;letter-spacing:-.05em;margin:20px 0}h1 span,.section-title span{color:var(--cyan)}.hero p{color:#d5e0eb;font-size:1.08rem;max-width:780px}.hero p strong{color:white}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:30px;font-weight:800;font-size:.9rem}.primary{background:var(--cyan);color:var(--navy)}.secondary{border:1px solid #ffffff60;color:white}.chips,.tags,.profile-tags{display:flex;flex-wrap:wrap;gap:8px}.chips span{padding:5px 11px;border:1px solid #ffffff30;border-radius:30px;color:#e5edf5;font-size:.78rem}
+.section{padding:78px 0}.section-head{display:grid;grid-template-columns:42px 1fr;gap:14px;margin-bottom:30px}.num{color:var(--petrol);font-weight:900;padding-top:5px}.kicker{color:var(--petrol);font-size:.7rem}.section-title{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.18;letter-spacing:-.04em;color:var(--navy);margin:7px 0 0}.section-title span{color:var(--petrol)}.intro{margin:-10px 0 28px 56px;color:var(--muted);max-width:780px}
+.grid-about{display:grid;grid-template-columns:1.5fr .8fr;gap:20px}.panel,.experience-card,.project-card,.skill-card,.education-card,.profile-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:0 12px 35px #0b17280b}.panel p{color:#506075;margin:0 0 13px}.panel p:last-child{margin:0}.panel h3,.profile-card h3{margin:0 0 14px;color:var(--navy)}.approach-list{display:grid;gap:9px}.approach-item{font-weight:750}.approach-item b{display:inline-grid;place-items:center;width:29px;height:29px;margin-right:10px;border-radius:8px;background:#e6f5f4;color:var(--petrol);font-size:.75rem}
+.experience-list{display:grid;gap:17px}.experience-card{display:grid;grid-template-columns:150px 1fr;gap:24px}.duration{font-weight:900;color:var(--petrol)}.duration small{display:block;color:var(--muted);font-weight:650}.exp-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.exp-head h3,.project-card h3{margin:0;color:var(--navy);font-size:1.16rem}.company{color:var(--petrol);font-weight:800;margin:3px 0 10px}.pill,.status{font-size:.68rem;font-weight:850;letter-spacing:.06em;background:#e8f5f4;color:#087176;padding:5px 10px;border-radius:30px;height:max-content}.clean{padding-left:19px;color:#506075;margin:10px 0}.clean li{margin:7px 0}.tags{margin-top:14px}.tags span{font-size:.72rem;font-weight:650;color:#385367;background:#f5f9fb;border:1px solid #dce7ed;border-radius:7px;padding:4px 8px}
+.project-grid,.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project-card{display:flex;flex-direction:column}.project-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.project-no{color:var(--petrol);font-weight:900}.status{background:#edf3f7;color:#496778}.project-card p,.skill-card p{color:#566579;font-size:.92rem}.project-link{color:var(--petrol);font-weight:850;font-size:.87rem;margin-top:auto;padding-top:14px}.project-link:hover{text-decoration:underline}.skill-card h3{margin:0;color:var(--navy);font-size:1.05rem}.skill-card p{margin:5px 0 13px}
+.education-list{display:grid;gap:12px}.education-card{display:grid;grid-template-columns:140px 1fr;gap:15px;padding:20px}.edu-date{color:var(--petrol);font-weight:900}.education-card h3{margin:0;color:var(--navy);font-size:1rem}.education-card p{margin:4px 0 0;color:var(--muted);font-size:.9rem}.certs{margin-top:28px}.certs h3{color:var(--navy)}.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.cert{padding:15px;background:white;border:1px solid var(--line);border-radius:12px}.cert strong{display:block;color:var(--navy);font-size:.85rem}.cert span{font-size:.78rem;color:var(--muted)}
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.profile-card{box-shadow:none}.profile-row{display:flex;justify-content:space-between;gap:10px;margin:8px 0;font-size:.9rem}.profile-row span{color:var(--muted)}.profile-tags span{font-size:.75rem;padding:5px 8px;border-radius:7px;background:#f0f6f8;color:#405c6e}
+.contact{background:var(--navy);color:white}.contact .section-title{color:white}.contact-copy{color:#cbd8e4;max-width:730px;margin:14px 0 25px}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.contact-item{padding:16px;border:1px solid #ffffff25;background:#ffffff09;border-radius:12px;overflow-wrap:anywhere}.contact-item small{display:block;color:var(--cyan);font-size:.68rem;font-weight:900;letter-spacing:.12em;margin-bottom:5px}.contact-item strong{font-size:.88rem}.portfolio-link{display:inline-block;margin-top:16px;color:var(--cyan);font-size:.9rem}
+footer{background:#07111e;color:#c5d2df;padding:22px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.footer-logo{font-weight:900;letter-spacing:.1em;color:white}.footer-inner p,.footer-note{margin:3px 0 0;color:#93a4b7;font-size:.8rem}
+@media(max-width:800px){.nav-inner{align-items:flex-start;flex-direction:column;padding:13px 0}.nav-links{gap:10px 16px}.grid-about,.profile-grid{grid-template-columns:1fr}.experience-card{grid-template-columns:1fr;gap:8px}.contact-grid{grid-template-columns:1fr}.cert-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.container{width:calc(100% - 28px)}.hero{padding:72px 0}.section{padding:58px 0}.section-head{grid-template-columns:28px 1fr;gap:9px}.intro{margin-left:37px}.project-grid,.skills-grid{grid-template-columns:1fr}.education-card{grid-template-columns:1fr;gap:4px}.cert-grid{grid-template-columns:1fr}.panel,.experience-card,.project-card,.skill-card{padding:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-
-<header class="navbar">
-<div class="nav-container">
-<a href="#accueil" class="logo">MARWA<span>.</span></a>
-<nav class="nav-menu">
-<a href="#apropos">À propos</a>
-<a href="#experience">Expérience</a>
-<a href="#projets">Projets</a>
-<a href="#competences">Compétences</a>
-<a href="#formation">Formation</a>
-<a href="#contact">Contact</a>
-</nav>
-</div>
-</header>
+<header class="navbar"><div class="container nav-inner">
+<a class="logo" href="#accueil">MARWA<span>.</span></a>
+<nav class="nav-links" aria-label="Navigation principale">
+<a href="#apropos">À propos</a><a href="#experience">Expérience</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#formation">Formation</a><a href="#contact">Contact</a>
+</nav></div></header>
 
 <main>
+<section class="hero" id="accueil"><div class="container hero-content">
+<div class="eyebrow">Ingénieure DevOps & Cloud Junior · Kubernetes · GitOps · CI/CD</div>
+<h1>Je conçois et automatise <span>des infrastructures fiables.</span></h1>
+<p>Ingénieure diplômée en Génie Logiciel et Systèmes d’Information, spécialisée en <strong>DevOps, Cloud Computing et automatisation</strong>. Je cumule près de neuf mois d’expérience pratique en entreprise à travers deux stages : DevOps chez Softifi et Deep Learning au laboratoire ETIS. Je développe également des plateformes Cloud Native, CI/CD et GitOps.</p>
+<div class="actions"><a class="btn primary" href="#projets">Découvrir mes projets</a><a class="btn secondary" href="#contact">Me contacter</a></div>
+<div class="chips"><span>Linux</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>Jenkins</span><span>Terraform</span><span>Ansible</span><span>Azure</span><span>Python</span></div>
+</div></section>
 
-<section class="hero" id="accueil">
-<div class="hero-content">
-<span class="hero-label">INGÉNIEURE DEVOPS JUNIOR · CLOUD · AUTOMATISATION</span>
-<h1>Je conçois et automatise <span>des solutions fiables.</span></h1>
-<p class="hero-description">
-Ingénieure en Génie Logiciel et Systèmes d’Information, spécialisée en <strong>DevOps</strong>, automatisation et industrialisation d’applications. Expérience en environnement DevOps : Docker, CI/CD (Jenkins), Ansible, Vagrant et Azure. Je développe également des projets en Intelligence Artificielle, Machine Learning et Data.
-</p>
-<div class="hero-actions">
-<a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
-<a href="#contact" class="btn btn-secondary">Me contacter</a>
+<section class="section" id="apropos"><div class="container">
+<div class="section-head"><div class="num">01</div><div><div class="kicker">À PROPOS</div><h2 class="section-title">Construire des solutions <span>Cloud et logicielles fiables.</span></h2></div></div>
+<div class="grid-about">
+<div class="panel">
+<p>Ingénieure diplômée en Génie Logiciel et Systèmes d’Information (ISIMG, 2025), je m’oriente vers les métiers DevOps et Cloud.</p>
+<p>Mes deux stages représentent neuf mois d’expérience pratique cumulée : automatisation d’environnements Linux, conteneurisation, pipelines Jenkins et déploiement d’applications chez Softifi ; traitement de signaux EEG et Deep Learning au laboratoire ETIS.</p>
+<p>Je développe une plateforme Cloud Native avec FastAPI, PostgreSQL, GitHub Actions, Kubernetes, Helm, Argo CD, Terraform, Prometheus et Grafana. Je m’intéresse particulièrement à l’automatisation, à la livraison continue, à la sécurité et à l’observabilité.</p>
+<p>Je recherche un premier poste en ESN ou en entreprise en Île-de-France pour contribuer à des projets DevOps, Cloud et infrastructure.</p>
 </div>
-<div class="hero-stack">
-<span>DevOps</span><span>Cloud</span><span>CI/CD</span><span>Python</span><span>Docker</span><span>Ansible</span><span>Azure</span><span>AI & Data</span>
-</div>
-</div>
-<div class="hero-visual" aria-hidden="true">
-<div class="hero-grid"></div>
-<div class="hero-circle"><span>BUILD</span><span>TEST</span><span>LEARN</span><span>IMPROVE</span></div>
-</div>
-</section>
+<aside class="panel"><h3>Mon approche</h3><div class="approach-list">
+<div class="approach-item"><b>01</b>Comprendre</div><div class="approach-item"><b>02</b>Concevoir</div><div class="approach-item"><b>03</b>Automatiser</div><div class="approach-item"><b>04</b>Tester</div><div class="approach-item"><b>05</b>Améliorer</div>
+</div></aside>
+</div></div></section>
 
-<section class="section about" id="apropos">
-<div class="section-header">
-<span class="section-number">01</span>
-<div>
-<span class="section-kicker">À PROPOS</span>
-<h2>Construire des solutions <span>logicielles fiables et intelligentes.</span></h2>
-</div>
-</div>
-<div class="about-content">
-<div class="about-main">
-<p class="section-intro">Ingénieure en génie logiciel et systèmes d’information, spécialisée en DevOps, automatisation et industrialisation d’applications.</p>
-<p>J’ai travaillé sur l’automatisation de tâches avec Python et Bash, la conteneurisation avec Docker, les pipelines CI/CD (Jenkins, GitHub Actions) et l’automatisation de l’infrastructure avec Ansible et Vagrant, sur Microsoft Azure.</p>
-<p>Je me forme actuellement à Kubernetes (préparation de la certification CKA) et à Google Cloud, et je découvre Terraform, Prometheus et Grafana.</p>
-<p>En parallèle, je développe des projets en Intelligence Artificielle, Machine Learning, Data et RAG. J’accorde une importance particulière à la fiabilité, l’automatisation, la documentation technique et l’amélioration continue.</p>
-</div>
-<div class="about-approach">
-<span class="approach-label">MON APPROCHE</span>
-<div class="approach-list">
-<div class="approach-item"><span>01</span><strong>Imagine</strong></div>
-<div class="approach-item"><span>02</span><strong>Build</strong></div>
-<div class="approach-item"><span>03</span><strong>Test</strong></div>
-<div class="approach-item"><span>04</span><strong>Learn</strong></div>
-<div class="approach-item"><span>05</span><strong>Improve</strong></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="section experience" id="experience">
-<div class="section-header">
-<span class="section-number">02</span>
-<div>
-<span class="section-kicker">EXPÉRIENCE PROFESSIONNELLE</span>
-<h2>Une expérience orientée <span>DevOps & Automatisation.</span></h2>
-</div>
-</div>
+<section class="section" id="experience"><div class="container">
+<div class="section-head"><div class="num">02</div><div><div class="kicker">EXPÉRIENCES PROFESSIONNELLES</div><h2 class="section-title">Neuf mois d’expérience <span>à travers deux stages.</span></h2></div></div>
+<p class="intro">Expériences réalisées en environnement professionnel, en DevOps et en Deep Learning. Les durées sont indiquées sans inventer de dates calendaires.</p>
 <div class="experience-list">
+<article class="experience-card"><div class="duration">3 mois<small>Stage · DevOps</small></div><div>
+<div class="exp-head"><div><h3>Stagiaire DevOps — Automatisation et CI/CD</h3><div class="company">Softifi</div></div><span class="pill">STAGE</span></div>
+<ul class="clean">
+<li>Mis en place un environnement multi-VM avec Vagrant et des connexions SSH par clés ; installé Jenkins derrière Nginx en reverse proxy.</li>
+<li>Configuré un job Jenkins déployant un dépôt Git sur une VM distante via SSH ; automatisé les builds à chaque push avec des webhooks Git et Ngrok.</li>
+<li>Automatisé l’installation d’Odoo 16 et PostgreSQL avec un playbook Ansible ; conteneurisé l’application avec Docker et Docker Compose.</li>
+<li>Développé un pipeline CI/CD Jenkins (Jenkinsfile) déployant les modules Odoo : checkout, test SSH, clonage, copie et redémarrage du service.</li>
+</ul><div class="tags"><span>Linux</span><span>Vagrant</span><span>SSH</span><span>Jenkins</span><span>Nginx</span><span>Ansible</span><span>Docker</span><span>Docker Compose</span><span>Odoo 16</span><span>PostgreSQL</span></div>
+</div></article>
+<article class="experience-card"><div class="duration">6 mois<small>Stage de fin d’études · Deep Learning</small></div><div>
+<div class="exp-head"><div><h3>Stagiaire PFE — Deep Learning et EEG</h3><div class="company">Laboratoire ETIS, CY Cergy Paris Université</div></div><span class="pill">STAGE PFE</span></div>
+<ul class="clean">
+<li>Conçu une interface cerveau-ordinateur pour le décodage de l’imagerie motrice à partir de signaux EEG.</li>
+<li>Construit un pipeline de données reproductible : filtrage, fenêtrage et normalisation sans fuite, avec Git et conteneurisation Docker.</li>
+<li>Comparé un modèle EEGNet + Transformer à des modèles de référence : précision d’environ 79 % et AUC de 0,87 sur 62 canaux.</li>
+</ul><div class="tags"><span>Python</span><span>EEG</span><span>Deep Learning</span><span>EEGNet</span><span>Transformer</span><span>Git</span><span>Docker</span></div>
+</div></article>
+</div></div></section>
 
-<article class="experience-item">
-<div class="experience-date"><span>Oct. 2025 — Août 2026</span><small>Stage</small></div>
-<div class="experience-content">
-<div class="experience-heading">
-<div><h3>Stagiaire DevOps Automation</h3><h4>Softifi</h4></div>
-<span class="experience-type">Stage</span>
-</div>
-<ul>
-<li>Déploiement d’un environnement Odoo/PostgreSQL avec Docker et Docker Compose.</li>
-<li>Configuration de machines virtuelles avec Vagrant et Ansible.</li>
-<li>Mise en place de pipelines CI/CD Jenkins pour un déploiement automatisé via SSH.</li>
-<li>Automatisation de déploiements et de configurations avec Python et Bash.</li>
-<li>Administration Linux et configuration de services avec Nginx et SSH.</li>
-</ul>
-<div class="tags"><span>Docker</span><span>Docker Compose</span><span>Odoo</span><span>PostgreSQL</span><span>Vagrant</span><span>Ansible</span><span>Jenkins</span><span>SSH</span><span>Python</span><span>Bash</span><span>Nginx</span></div>
-</div>
-</article>
+<section class="section" id="projets"><div class="container">
+<div class="section-head"><div class="num">03</div><div><div class="kicker">PROJETS TECHNIQUES</div><h2 class="section-title">Des réalisations orientées <span>Cloud, DevOps et IA.</span></h2></div></div>
+<p class="intro">Projets personnels, académiques et techniques présentés selon les informations de mon CV.</p>
+<div class="project-grid">
+<article class="project-card"><div class="project-top"><span class="project-no">01</span><span class="status">CLOUD NATIVE · GITOPS</span></div>
+<h3>Cloud Native GitOps Platform</h3>
+<p>Application Python/FastAPI avec PostgreSQL et tests automatisés, conteneurisée avec Docker et Docker Compose. Pipeline GitHub Actions pour les tests, le lint, le scan de sécurité, le build et la publication d’image sur GHCR.</p>
+<p>Déploiement Kubernetes avec Helm, livraison GitOps avec Argo CD, infrastructure provisionnée avec Terraform et monitoring Prometheus/Grafana.</p>
+<div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span><span>GHCR</span><span>Kubernetes</span><span>Helm</span><span>Argo CD</span><span>Terraform</span><span>Prometheus</span><span>Grafana</span></div>
+<a class="project-link" href="https://github.com/Marwajouili" target="_blank" rel="noopener noreferrer">Voir mes dépôts GitHub ↗</a></article>
+<article class="project-card"><div class="project-top"><span class="project-no">02</span><span class="status">MULTI-CLOUD · EN COURS</span></div>
+<h3>Plateformes multi-cloud</h3>
+<p>Conception de l’architecture et de la documentation pour des plateformes basées sur AWS ECS Fargate, Azure Container Apps et GCP Cloud Run. Infrastructure décrite avec Terraform et automatisation envisagée avec GitHub Actions. Déploiements en cours.</p>
+<div class="tags"><span>AWS ECS Fargate</span><span>Azure Container Apps</span><span>GCP Cloud Run</span><span>Terraform</span><span>GitHub Actions</span></div></article>
+</div></div></section>
 
-<article class="experience-item">
-<div class="experience-date"><span>Fév. 2025 — Août 2025</span><small>6 mois</small></div>
-<div class="experience-content">
-<div class="experience-heading">
-<div><h3>Ingénieure IA / Deep Learning</h3><h4>Laboratoire ETIS, ENSEA · Cergy</h4></div>
-<span class="experience-type">Stage de fin d’études</span>
-</div>
-<ul>
-<li>Développement d’une interface cerveau-machine à partir de signaux EEG avec Python, PyTorch et TensorFlow.</li>
-<li>Industrialisation de la chaîne de traitement : prétraitement, extraction de caractéristiques, évaluation et automatisation.</li>
-</ul>
-<div class="tags"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>EEG</span><span>Deep Learning</span></div>
-</div>
-</article>
-
-</div>
-</section>
-
-<section class="section projects" id="projets">
-<div class="section-header">
-<span class="section-number">03</span>
-<div>
-<span class="section-kicker">PROJETS</span>
-<h2>Des projets pour <span>construire et expérimenter.</span></h2>
-</div>
-</div>
-<p class="projects-intro">Une sélection de projets personnels, académiques et professionnels couvrant le DevOps, le Cloud, l’Intelligence Artificielle, la Data et le Software Engineering.</p>
-<div class="projects-grid">
-
-<article class="project-card featured">
-<div class="project-top"><span class="project-number">01</span><span class="project-status ongoing">PROJET PERSONNEL · DEVOPS</span></div>
-<h3>Active Ops</h3>
-<p>Supervision et automatisation des opérations IT : suivi des incidents, tâches opérationnelles et indicateurs de disponibilité.</p>
-<div class="tags"><span>Supervision</span><span>Automatisation</span><span>Incidents</span><span>Disponibilité</span></div>
-</article>
-
-<article class="project-card featured">
-<div class="project-top"><span class="project-number">02</span><span class="project-status ongoing">EN DÉVELOPPEMENT</span></div>
-<h3>AI Cloud FinOps Assistant</h3>
-<p>Plateforme combinant Data Engineering, analyse des coûts Cloud, Machine Learning, RAG et LLM pour analyser et optimiser les dépenses Cloud, avec automatisation du suivi des consommations et recommandations d’optimisation.</p>
-<div class="project-details">
-<div><strong>Data</strong><span>ingestion & analyse</span></div>
-<div><strong>ML</strong><span>anomalies & prévision</span></div>
-<div><strong>RAG</strong><span>assistant intelligent</span></div>
-<div><strong>API</strong><span>FastAPI</span></div>
-</div>
-<div class="tags"><span>Python</span><span>Data Engineering</span><span>Machine Learning</span><span>RAG</span><span>LLM</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span></div>
-<p class="project-note">Architecture et environnement initial en place · développement en cours.</p>
-<a href="https://github.com/Marwajouili/ai-cloud-finops-assistant" target="_blank" rel="noopener noreferrer" class="project-link">Voir le projet sur GitHub →</a>
-</article>
-
-<article class="project-card">
-<div class="project-top"><span class="project-number">03</span><span class="project-status professional">STAGE · DEVOPS</span></div>
-<h3>Odoo Deployment Automation</h3>
-<p>Déploiement d’un environnement Odoo/PostgreSQL avec Docker Compose, VM configurées avec Vagrant et Ansible, et pipelines CI/CD Jenkins pour un déploiement automatisé via SSH.</p>
-<div class="tags"><span>Docker Compose</span><span>Vagrant</span><span>Ansible</span><span>Jenkins</span><span>SSH</span><span>Linux</span></div>
-<p class="project-note">Réalisé lors du stage chez Softifi (2025 – 2026). Certains éléments peuvent être confidentiels.</p>
-</article>
-
-<article class="project-card featured">
-<div class="project-top"><span class="project-number">04</span><span class="project-status completed">PROJET IA</span></div>
-<h3>AI Research Assistant — RAG</h3>
-<p>Assistant de recherche basé sur une architecture Retrieval-Augmented Generation permettant d’interroger une collection d’articles scientifiques avec des réponses contextualisées par les sources.</p>
-<div class="project-details">
-<div><strong>5</strong><span>articles scientifiques</span></div>
-<div><strong>578</strong><span>chunks indexés</span></div>
-<div><strong>100%</strong><span>source hit rate</span></div>
-<div><strong>93.3%</strong><span>topic coverage</span></div>
-</div>
-<div class="tags"><span>Python</span><span>RAG</span><span>LLM</span><span>ChromaDB</span><span>Ollama</span><span>FastAPI</span><span>Streamlit</span></div>
-<a href="https://github.com/Marwajouili/ai-research-assistant-rag" target="_blank" rel="noopener noreferrer" class="project-link">Voir le projet sur GitHub →</a>
-</article>
-
-<article class="project-card">
-<div class="project-top"><span class="project-number">05</span><span class="project-status academic">PFE · RECHERCHE</span></div>
-<h3>Brain-Computer Interface</h3>
-<p>Interface cerveau-machine : classification de signaux EEG par Deep Learning, avec industrialisation de la chaîne de traitement (prétraitement, extraction de caractéristiques, évaluation).</p>
-<div class="tags"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>EEG</span><span>EEGNet</span><span>Transformer</span><span>CSP</span><span>PCA</span><span>SVM</span><span>LDA</span></div>
-<p class="project-note">Projet de fin d’études — Laboratoire ETIS / ENSEA · 2025</p>
-</article>
-
-<article class="project-card">
-<div class="project-top"><span class="project-number">06</span><span class="project-status academic">PROJET ACADÉMIQUE</span></div>
-<h3>Twitter Sentiment Analysis</h3>
-<p>Projet Data et NLP dédié à l’analyse automatique des sentiments à partir de données Twitter, avec préparation, transformation et analyse des données.</p>
-<div class="tags"><span>Python</span><span>NLP</span><span>Machine Learning</span><span>ETL</span><span>Pandas</span><span>Scikit-learn</span></div>
-<p class="project-note">Projet académique · 2024</p>
-</article>
-
-<article class="project-card">
-<div class="project-top"><span class="project-number">07</span><span class="project-status academic">COMPUTER VISION</span></div>
-<h3>Object Detection Platform</h3>
-<p>Plateforme expérimentale de détection d’objets combinant Computer Vision, Machine Learning et pratiques de déploiement logiciel.</p>
-<div class="tags"><span>Python</span><span>Computer Vision</span><span>Deep Learning</span><span>Docker</span><span>API</span></div>
-</article>
-
-<article class="project-card">
-<div class="project-top"><span class="project-number">08</span><span class="project-status academic">SOFTWARE ENGINEERING</span></div>
-<h3>Car Rental Platform</h3>
-<p>Application de gestion de location de véhicules : développement logiciel, gestion des données et architecture applicative.</p>
-<div class="tags"><span>Java</span><span>SQL</span><span>Software Engineering</span><span>Database</span></div>
-</article>
-
-<article class="project-card">
-<div class="project-top"><span class="project-number">09</span><span class="project-status academic">ENTERPRISE SOFTWARE</span></div>
-<h3>Hotel Management Application</h3>
-<p>Application de gestion hôtelière : gestion métier, persistance des données et développement logiciel.</p>
-<div class="tags"><span>Java</span><span>SQL</span><span>Software Engineering</span><span>Database</span></div>
-</article>
-
-</div>
-</section>
-
-<section class="section skills" id="competences">
-<div class="section-header">
-<span class="section-number">04</span>
-<div>
-<span class="section-kicker">COMPÉTENCES</span>
-<h2>Une stack orientée <span>automatisation et fiabilité.</span></h2>
-</div>
-</div>
+<section class="section" id="competences"><div class="container">
+<div class="section-head"><div class="num">04</div><div><div class="kicker">COMPÉTENCES TECHNIQUES</div><h2 class="section-title">Une stack orientée <span>automatisation et fiabilité.</span></h2></div></div>
 <div class="skills-grid">
+<article class="skill-card"><h3>Cloud</h3><p>Cloud public et plateformes de déploiement.</p><div class="tags"><span>Microsoft Azure (AZ-900)</span><span>AWS — projets en cours</span><span>Google Cloud — projets en cours</span></div></article>
+<article class="skill-card"><h3>Conteneurs & orchestration</h3><p>Construction et déploiement d’applications conteneurisées.</p><div class="tags"><span>Docker</span><span>Docker Compose</span><span>Kubernetes</span><span>Helm</span></div></article>
+<article class="skill-card"><h3>CI/CD & GitOps</h3><p>Automatisation des tests, builds et déploiements.</p><div class="tags"><span>GitHub Actions</span><span>Jenkins</span><span>Jenkinsfile</span><span>Argo CD</span><span>GHCR</span><span>Webhooks</span></div></article>
+<article class="skill-card"><h3>Infrastructure as Code</h3><p>Configuration et provisionnement d’environnements.</p><div class="tags"><span>Terraform</span><span>Ansible</span><span>Vagrant</span></div></article>
+<article class="skill-card"><h3>Systèmes & scripting</h3><p>Administration et automatisation.</p><div class="tags"><span>Linux</span><span>Nginx</span><span>Windows Server</span><span>Python</span><span>FastAPI</span><span>Bash</span><span>Git</span><span>GitHub</span></div></article>
+<article class="skill-card"><h3>Monitoring & sécurité</h3><p>Observabilité et pratiques de sécurisation.</p><div class="tags"><span>Prometheus</span><span>Grafana</span><span>SSH par clés</span><span>Scan de sécurité en CI</span><span>Sécurité des conteneurs</span><span>TLS — TP sandbox Azure</span></div></article>
+</div></div></section>
 
-<div class="skill-group">
-<span class="skill-index">01</span>
-<h3>DevOps & Automatisation</h3>
-<p>Conteneurisation, CI/CD, automatisation, Infrastructure as Code, systèmes et serveurs.</p>
-<div class="skill-list">
-<span>Docker</span><span>Docker Compose</span><span>Jenkins</span><span>GitHub Actions</span><span>Git</span><span>GitFlow</span><span>Ansible</span><span>Vagrant</span><span>Python</span><span>Bash</span><span>Terraform (notions)</span><span>Linux Ubuntu</span><span>SSH</span><span>Nginx</span><span>Windows</span><span>Agile / Scrum</span>
-</div>
-</div>
-
-<div class="skill-group">
-<span class="skill-index">02</span>
-<h3>Cloud & Plateformes</h3>
-<p>Cloud Microsoft Azure, Google Cloud en formation et Kubernetes en préparation de la certification CKA.</p>
-<div class="skill-list">
-<span>Microsoft Azure</span><span>Azure DevOps</span><span>Google Cloud (en formation)</span><span>Kubernetes (préparation CKA)</span><span>Supervision</span><span>Sécurité</span><span>Automatisation des déploiements</span>
-</div>
-</div>
-
-<div class="skill-group">
-<span class="skill-index">03</span>
-<h3>Observabilité & Production IT</h3>
-<p>Maintien en condition opérationnelle, support N1/N2, gestion des incidents et analyse des logs.</p>
-<div class="skill-list">
-<span>MCO</span><span>Support N1/N2</span><span>Gestion des incidents</span><span>Analyse des logs</span><span>Procédures d’exploitation</span><span>Prometheus (notions)</span><span>Grafana (notions)</span><span>ELK / OpenSearch (notions)</span><span>Alerting</span>
-</div>
-</div>
-
-<div class="skill-group">
-<span class="skill-index">04</span>
-<h3>Développement & Bases de données</h3>
-<p>Développement logiciel, backend et web, bases de données et data engineering.</p>
-<div class="skill-list">
-<span>Python</span><span>Java</span><span>C</span><span>C++</span><span>SQL</span><span>JavaScript</span><span>Node.js</span><span>Symfony</span><span>Vue.js</span><span>Jakarta EE</span><span>API REST</span><span>PostgreSQL</span><span>Pandas</span><span>NumPy</span><span>Talend</span><span>ETL</span><span>Hadoop</span><span>Spark</span>
-</div>
-</div>
-
-<div class="skill-group">
-<span class="skill-index">05</span>
-<h3>IA & MLOps</h3>
-<p>Machine Learning, Deep Learning, applications LLM et industrialisation de modèles.</p>
-<div class="skill-list">
-<span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>scikit-learn</span><span>NLP</span><span>Vision par ordinateur</span><span>Séries temporelles</span><span>Signaux EEG</span><span>RAG</span><span>LLM</span><span>MLflow (en apprentissage)</span><span>DVC (en apprentissage)</span><span>Argo CD (en apprentissage)</span>
-</div>
-</div>
-
-</div>
-</section>
-
-<section class="section education" id="formation">
-<div class="section-header">
-<span class="section-number">05</span>
-<div>
-<span class="section-kicker">FORMATION</span>
-<h2>Une formation en <span>Génie Logiciel & Cloud.</span></h2>
-</div>
-</div>
+<section class="section" id="formation"><div class="container">
+<div class="section-head"><div class="num">05</div><div><div class="kicker">FORMATION & CERTIFICATIONS</div><h2 class="section-title">Un parcours en <span>génie logiciel et systèmes.</span></h2></div></div>
 <div class="education-list">
+<article class="education-card"><div class="edu-date">2022 — 2025</div><div><h3>Diplôme d’ingénieur en Génie Logiciel et Systèmes d’Information</h3><p>ISIMG, Université de Gabès — Tunisie</p></div></article>
+<article class="education-card"><div class="edu-date">2020 — 2022</div><div><h3>Cycle préparatoire intégré</h3><p>ISIMG — Tunisie</p></div></article>
+</div>
+<div class="certs"><h3>Certifications & préparation</h3><div class="cert-grid">
+<div class="cert"><strong>Microsoft Azure Fundamentals</strong><span>AZ-900 · Obtenue en 2023</span></div>
+<div class="cert"><strong>Microsoft Azure AI Fundamentals</strong><span>AI-900 · Obtenue en 2023</span></div>
+<div class="cert"><strong>Scrum</strong><span>Certification · 2023</span></div>
+<div class="cert"><strong>Microsoft Azure Administrator</strong><span>AZ-104 · Préparation prévue en janvier 2027</span></div>
+<div class="cert"><strong>AWS Solutions Architect Associate</strong><span>Objectif de certification</span></div>
+<div class="cert"><strong>Google Associate Cloud Engineer</strong><span>Objectif de certification</span></div>
+</div></div></div></section>
 
-<article class="education-item">
-<div class="education-date">2022 — 2025</div>
-<div class="education-content">
-<h3>Diplôme d’ingénieur (Bac+5) — Génie Logiciel et Systèmes d’Information</h3>
-<h4>ISIMG, Tunisie</h4>
-<p>Formation en Génie Logiciel et Systèmes d’Information avec spécialisation en technologies Cloud.</p>
-<span class="education-highlight">Mention Très Bien</span>
-</div>
-</article>
-
-<article class="education-item">
-<div class="education-date">2020 — 2022</div>
-<div class="education-content">
-<h3>Cycle Préparatoire Intégré — Maths, Physique, Informatique</h3>
-<h4>ISIMG, Tunisie</h4>
-<p>Formation scientifique et informatique préparant au cycle ingénieur.</p>
-</div>
-</article>
-
-<article class="education-item">
-<div class="education-date">2020</div>
-<div class="education-content">
-<h3>Baccalauréat Sciences Expérimentales</h3>
-<h4>Tunisie</h4>
-</div>
-</article>
-
-</div>
-
-<div class="certifications">
-<span class="section-kicker">CERTIFICATIONS & FORMATIONS</span>
-<div class="certification-grid">
-<div class="certification-card"><strong>Microsoft Azure Fundamentals</strong><span>AZ-900 · 2023</span></div>
-<div class="certification-card"><strong>Microsoft Azure AI Fundamentals</strong><span>AI-900 · 2023</span></div>
-<div class="certification-card"><strong>Scrum Fundamentals Certified</strong><span>2023</span></div>
-<div class="certification-card"><strong>Claude Architect</strong><span>Anthropic</span></div>
-<div class="certification-card"><strong>Certified Kubernetes Administrator</strong><span>CKA · Préparation en cours</span></div>
-<div class="certification-card"><strong>Google Cloud Digital Leader</strong><span>Préparation en cours</span></div>
-<div class="certification-card"><strong>Formation Google Cloud — SFEIR</strong><span>Novembre 2026</span></div>
-<div class="certification-card"><strong>Statut National d’Étudiant-Entrepreneur</strong><span>SNEE · 2022</span></div>
-</div>
-</div>
-</section>
-
-<section class="section profile">
-<div class="section-header">
-<span class="section-number">06</span>
-<div>
-<span class="section-kicker">PROFIL</span>
-<h2>Au-delà de la <span>technologie.</span></h2>
-</div>
-</div>
+<section class="section" id="profil"><div class="container">
+<div class="section-head"><div class="num">06</div><div><div class="kicker">PROFIL</div><h2 class="section-title">Compétences humaines et <span>langues.</span></h2></div></div>
 <div class="profile-grid">
+<article class="profile-card"><h3>Langues</h3><div class="profile-row"><strong>Français</strong><span>Courant</span></div><div class="profile-row"><strong>Anglais</strong><span>B2</span></div></article>
+<article class="profile-card"><h3>Atouts</h3><div class="profile-tags"><span>Adaptabilité</span><span>Curiosité</span><span>Communication</span><span>Travail d’équipe</span><span>Résolution de problèmes</span><span>Organisation</span></div></article>
+<article class="profile-card"><h3>Méthodes</h3><div class="profile-tags"><span>Agile</span><span>Scrum</span><span>GitFlow</span><span>Documentation technique</span><span>Amélioration continue</span></div></article>
+</div></div></section>
 
-<div class="profile-card">
-<h3>Langues</h3>
-<div class="profile-item"><strong>Français</strong><span>Courant</span></div>
-<div class="profile-item"><strong>Anglais</strong><span>B2 · TOEIC 700 / 990</span></div>
+<section class="section contact" id="contact"><div class="container">
+<div class="kicker">CONTACT</div><h2 class="section-title">Construisons quelque chose <span>d’utile.</span></h2>
+<p class="contact-copy">Je recherche un premier poste en CDI en tant qu’Ingénieure DevOps Junior ou Cloud Engineer Junior, en Île-de-France, pour contribuer à des projets d’automatisation, de CI/CD et d’infrastructure Cloud.</p>
+<div class="contact-grid">
+<a class="contact-item" href="mailto:juilimarwa2@gmail.com"><small>EMAIL</small><strong>juilimarwa2@gmail.com</strong></a>
+<a class="contact-item" href="tel:+33746363099"><small>TÉLÉPHONE</small><strong>07 46 36 30 99</strong></a>
+<a class="contact-item" href="https://github.com/Marwajouili" target="_blank" rel="noopener noreferrer"><small>GITHUB</small><strong>github.com/Marwajouili</strong></a>
 </div>
-
-<div class="profile-card">
-<h3>Atouts</h3>
-<div class="profile-tags">
-<span>Adaptabilité</span><span>Curiosité</span><span>Communication</span><span>Travail d’équipe</span><span>Résolution de problèmes</span><span>Gestion du stress</span><span>Organisation</span>
-</div>
-</div>
-
-<div class="profile-card">
-<h3>Méthodes</h3>
-<div class="profile-tags">
-<span>Agile</span><span>Scrum</span><span>GitFlow</span><span>Documentation technique</span><span>Amélioration continue</span>
-</div>
-</div>
-
-</div>
-</section>
-
-<section class="section contact" id="contact">
-<div class="contact-container">
-<span class="section-kicker">CONTACT</span>
-<h2>Construisons quelque chose <span>d’utile.</span></h2>
-<p>Je recherche un poste de Consultante DevOps Junior / Ingénieure DevOps Junior en CDI, en Île-de-France, pour contribuer à des projets cloud, CI/CD et automatisation.</p>
-<div class="contact-links">
-<a href="mailto:juilimarwa2@gmail.com" class="contact-link"><span class="contact-label">EMAIL</span><strong>juilimarwa2@gmail.com</strong></a>
-<a href="tel:+33746363099" class="contact-link"><span class="contact-label">TÉLÉPHONE</span><strong>07 46 36 30 99</strong></a>
-<a href="https://github.com/Marwajouili" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-label">GITHUB</span><strong>github.com/Marwajouili</strong></a>
-</div>
-</div>
-</section>
-
+<a class="portfolio-link" href="https://marwajouili.github.io/portfolio/">marwajouili.github.io/portfolio</a>
+</div></section>
 </main>
-
-<footer class="footer">
-<div class="footer-container">
-<div>
-<strong>MARWA<span>.</span></strong>
-<p>Ingénieure DevOps Junior · Cloud · Automatisation</p>
-</div>
-<div class="footer-center">Imagine · Build · Test · Learn · Improve</div>
-<div class="footer-right">© <span id="current-year"></span> Marwa JOUILI</div>
-</div>
-</footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+<footer><div class="container footer-inner"><div><div class="footer-logo">MARWA<span>.</span></div><p>Ingénieure DevOps & Cloud Junior</p></div><div class="footer-note">Imagine · Build · Test · Learn · Improve</div><div class="footer-note">© <span id="year"></span> Marwa JOUILI</div></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
